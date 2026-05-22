@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo-section">
+            <h2>EduSphere</h2>
+            <p>Student Dashboard</p>
+        </div>
+
+        <ul class="menu">
+            <li class="active">🏠 Dashboard</li>
+            <li>🎓 Students</li>
+            <li>📚 Courses</li>
+            <li>📊 Analytics</li>
+            <li>⚙ Settings</li>
+        </ul>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+
+            <div>
+                <h1>Student Management Dashboard</h1>
+                <p>Manage student records professionally</p>
+            </div>
+
+            <div class="top-right">
+
+                <div class="clock-card">
+                    <span id="clock">00:00:00</span>
+                </div>
+
+                <div class="profile">
+                    <img src="./img avatar.we" alt="profile">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STATS -->
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="stat-card blue">
+                <h3>Total Courses</h3>
+                <h2 id="totalCourses">0</h2>
+            </div>
+
+            <div class="stat-card pink">
+                <h3>Average Age</h3>
+                <h2 id="averageAge">0</h2>
+            </div>
+
+            <div class="stat-card green">
+                <h3>Study Timer</h3>
+                <h2 id="timer">00:00</h2>
+            </div>
+
+        </div>
+
+
+        <!-- FORM SECTION -->
+        <div class="form-section">
+
+            <div class="section-title">
+                <h2>Add New Student</h2>
+            </div>
+
+            <form id="studentForm">
+
+                <input type="text" id="name" placeholder="Student Name" required>
+
+                <input type="number" id="age" placeholder="Student Age" required>
+
+                <input type="text" id="course" placeholder="Course Name" required>
+
+                <button type="submit">Add Student</button>
+
+            </form>
+
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search student by name...">
+        </div>
+
+
+        <!-- STUDENTS -->
+        <div class="student-section">
+
+            <div class="section-title">
+                <h2>Student Records</h2>
+            </div>
+
+            <div class="student-grid" id="studentList"></div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="./javascript.js"></script>
+
+</body>
+</html>
